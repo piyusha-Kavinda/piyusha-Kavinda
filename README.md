@@ -1,5 +1,9 @@
 
+
 <div align="center">
+  <img src="./cyber-banner.png" width="100%" alt="Cybersecurity Profile Banner"/>
+</div>
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00695C,100:00FF88&height=200&section=header&text=Kavinda%20Senevirathna&fontSize=38&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
