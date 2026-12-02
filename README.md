@@ -1,2 +1,0 @@
-# -piyusha-Kavinda
-Personal profile
