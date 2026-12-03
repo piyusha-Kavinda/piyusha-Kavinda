@@ -13,6 +13,6 @@
 <ellipse cx="447.8816548612823" cy="199.17648215137092" rx="7" ry="4" fill="#3fb950"/>
 <line x1="455.3777272191178" y1="254.62659458999536" x2="500.35635366712796" y2="221.34252583179875" stroke="#568B52" stroke-width="1" stroke-linecap="round"/>
 <ellipse cx="500.35635366712796" cy="221.34252583179875" rx="7" ry="4" fill="#3fb950"/>
-<text x="425" y="470" fill="#7ee787" font-size="24" text-anchor="middle" font-family="monospace">10 Commits</text>
+<text x="425" y="470" fill="#7ee787" font-size="24" text-anchor="middle" font-family="monospace">14 Commits</text>
 <text x="425" y="495" fill="#8b949e" font-size="14" text-anchor="middle" font-family="monospace">Every commit is a step towards growth.</text>
 </svg>
